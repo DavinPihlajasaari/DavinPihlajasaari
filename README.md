@@ -1,7 +1,6 @@
 ## Hi there 👋
 
 #### I am Davin Pihlajasaari and I am a third year student at LAB University of Applied Sciences Learning Industrial Information technology. 
-![CAT](src="https://github.com/DavinPihlajasaari/ImageStorage/blob/main/IMG_1882.jpg", width="200", height="600")
 
 
 #### Past projects
@@ -21,5 +20,7 @@
 - You can refer to me as **he/him**.
 - Fun fact: I like to read a lot.
 
+
+![CAT](https://github.com/DavinPihlajasaari/ImageStorage/blob/main/IMG_1882.jpg)
 
  [![Linkedin](https://github.com/DavinPihlajasaari/ImageStorage/blob/main/Popular_Social_Media-22-128.webp)](https://www.linkedin.com/in/davin-pihlajasaari-907a16326/?trk=opento_sprofile_topcard)
